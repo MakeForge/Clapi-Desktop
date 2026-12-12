@@ -64,7 +64,7 @@ jobs:
 
       - name: Set up Gradle
         if: steps.check_quality.outputs.already_passed != 'true'
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v5
 
       - name: Grant execute permission for gradlew
         if: steps.check_quality.outputs.already_passed != 'true'
@@ -184,7 +184,7 @@ jobs:
 
       # ── 3. Gradle (validates wrapper, provides caching) ───────────────────────
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v5
 
       # ── 4. Permissions (POSIX only) ───────────────────────────────────────────
       - name: Grant execute permission for gradlew
